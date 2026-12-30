@@ -1,0 +1,30 @@
+input_base/
+input_release/
+create_pack.sh
+*.mrpack
+*.py
+.DS_Store
+Thumbs.db
+
+
+# Ignored configs (shared)
+**/config/crash_assistant/*
+!**/config/crash_assistant/config.toml
+**/config/iris.properties
+**/config/iris.properties.*
+**/config/sodium-fingerprint.json
+**/config/sodium-fingerprint.json.*
+**/config/NoChatReports/
+**/config/nochatreports*
+**/config/authme.jsonc
+**/config/authme.jsonc.*
+**/config/packed_packs/__version.json
+
+# Ignored only in base_client
+base_client/config/DistantHorizons.toml
+base_client/config/DistantHorizons.toml.*
+base_client/config/yosbr/config
+base_client/config/yosbr/config.*
+
+# Auto-generated shader folders
+**/shaderpacks/*EuphoriaPatches*/
