@@ -1,0 +1,13 @@
+name = "Startup Time"
+filename = "startup_time-1.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZRWcncy3/versions/y5wEEc5Q/startup_time-1.1.2.jar"
+hash-format = "sha512"
+hash = "34e062aa690bb3c33fbf54bf8782e97d286f690aa18b762b3f70bb13d5a65666d7995e998fcb70f52dbbadfc59c9407810e1308e46ae715e3310b1322f26106b"
+
+[update]
+[update.modrinth]
+mod-id = "ZRWcncy3"
+version = "y5wEEc5Q"

@@ -1,0 +1,13 @@
+name = "Particle Effects"
+filename = "ParticleEffects-2.0.1+1.21.1+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PLAGcSFJ/versions/vFYzZ7mm/ParticleEffects-2.0.1%2B1.21.1%2Bfabric.jar"
+hash-format = "sha512"
+hash = "bbc7429a9314354e4c64d25ac0007c8c98c92fc19d1fa45744ea91c23cfb3bd9aca9b436aae4938abe24e794e454f69019ceb7dba1d8e6193b123a0d8b2c0aeb"
+
+[update]
+[update.modrinth]
+mod-id = "PLAGcSFJ"
+version = "vFYzZ7mm"

@@ -1,0 +1,13 @@
+name = "PV_Base_1.0.0"
+author = "Ranux"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "371ea5170325cd4cd5b057ead301d4bca7f99cf1ea5c253179d1b89b0557a2d9"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"

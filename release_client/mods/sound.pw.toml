@@ -1,0 +1,13 @@
+name = "Sounds"
+filename = "sounds-3.0.0+1.21.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZouiUX7t/versions/e1KnQhyc/sounds-3.0.0%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "3f8d86faf955d5bfbb89083895b6adbc00e7f547463c73276b2fc75cd341f7cb84064569966e18c79fb4edc097b668e82ad6b10fa1149c76d9172e7fad2c30db"
+
+[update]
+[update.modrinth]
+mod-id = "ZouiUX7t"
+version = "e1KnQhyc"

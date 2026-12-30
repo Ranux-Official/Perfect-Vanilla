@@ -1,0 +1,13 @@
+name = "Assorted Wardens"
+filename = "Assorted Wardens - V.5.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kF3BbJJV/versions/AhpSXD0S/Assorted%20Wardens%20-%20V.5.0.zip"
+hash-format = "sha512"
+hash = "bb85b86d2fb6bd4bd40caf3aa05857e3baba05df8ef54a1ea371ed26197c3ddf042e7899d5ab85abad1590a8304ec8f4d680b1e818b3a4f31203fc60569e7c5e"
+
+[update]
+[update.modrinth]
+mod-id = "kF3BbJJV"
+version = "AhpSXD0S"

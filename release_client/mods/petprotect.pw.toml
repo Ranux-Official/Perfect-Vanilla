@@ -1,0 +1,13 @@
+name = "PetProtect"
+filename = "petprotect-fabric-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LeqaEyxB/versions/7bAbWIfw/petprotect-fabric-1.21.1-2.0.0.jar"
+hash-format = "sha512"
+hash = "1fba4c63d47a14b5db54c1e38f1b70ba9dabea624a19d7914f5e2ac2fd289c7246305a36fdb4466e350db0405a0f7aafef91243a4c1ec1ad03e1e60d8bd148d0"
+
+[update]
+[update.modrinth]
+mod-id = "LeqaEyxB"
+version = "7bAbWIfw"

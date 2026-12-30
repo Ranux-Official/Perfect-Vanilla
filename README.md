@@ -74,7 +74,7 @@ Just Minecraft, evolved.
 
 - 🧰 **Refined Gameplay:** Carefully selected quality-of-life improvements enhance inventory management, equipment slots, building, movement, interactions, and everyday survival without introducing unnecessary complexity.
 
-- ⚡ **Performance First:** A foundation of **37 carefully selected performance-related mods and optimizations**, individually tested and configured to provide an efficient experience across a wide range of hardware.
+- ⚡ **Performance First:** A foundation of **carefully selected performance-related mods and optimizations**, individually tested and configured to provide an efficient experience across a wide range of hardware.
 
 > **Designed primarily for singleplayer.** Some included client-side modifications may trigger multiplayer anti-cheat systems. Server compatibility is not guaranteed.
 
@@ -97,7 +97,7 @@ All included resource packs are carefully configured in a predefined loading ord
 
 ## ⚡ Performance and Optimization
 
-Performance is a core priority of Perfect Vanilla. I use **37 carefully selected and tested performance-related mods**, including Sodium, Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Krypton, and many more, to create a stable and efficient foundation.
+Performance is a core priority of Perfect Vanilla. I use **carefully selected and tested performance-related mods**, including Sodium, Lithium, FerriteCore, ModernFix, ImmediatelyFast, EntityCulling, Krypton, and many more, to create a stable and efficient foundation.
 
 The goal is to deliver a considerably lighter experience than many large modpacks while remaining accessible to lower-end hardware.
 
@@ -170,8 +170,6 @@ I recommend **Eclipse Adoptium (Temurin) Java 21 LTS**. Most Minecraft launchers
 For smoother garbage collection, especially when using **Distant Horizons**, I recommend experimenting with **Generational ZGC**:
 
 ```text
--Xms8G
--Xmx8G
 -XX:+UseZGC
 -XX:+ZGenerational
 -XX:+AlwaysPreTouch
@@ -182,6 +180,20 @@ For smoother garbage collection, especially when using **Distant Horizons**, I r
 These arguments provide a recommended starting configuration and may help reduce garbage collection pauses. However, they do not guarantee higher FPS or better performance on every system. Results depend on your hardware, workload, and configuration.
 
 If you experience worse performance or excessive memory usage, experiment with different JVM settings or return to your launcher's default configuration.
+
+---
+
+## 📥 How to Install
+
+There are three ways to install **Perfect Vanilla**. All methods produce the exact same modpack.
+
+| Method | Best For | Quick Overview |
+| :--- | :--- | :--- |
+| **Modrinth** *(Recommended)* | Most players | Click the green **Download** button on [Modrinth](https://modrinth.com/modpack/perfect-vanilla) and select the latest version. |
+| **GitHub Releases** | Manual imports | Go to [Releases](https://github.com/Ranux-Official/Perfect-Vanilla/releases), download the latest `.mrpack` file, and import it into your launcher. |
+| **Build from Source** | Developers & tinkerers | Clone the repository, run `/release_client/pack.sh` to generate the `.mrpack`, and import it into your launcher. |
+
+> For detailed step-by-step instructions, see the full **[Installation Guide (`HOW_TO_INSTALL.md`)](HOW_TO_INSTALL.md)**.
 
 ---
 

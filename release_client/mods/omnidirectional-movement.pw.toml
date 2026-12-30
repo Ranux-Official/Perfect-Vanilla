@@ -1,0 +1,13 @@
+name = "Omnidirectional Movement"
+filename = "omni-1.2-OVERHAUL+1.21.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FK8ma0OQ/versions/8IVweItE/omni-1.2-OVERHAUL%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "2a31c6b465f437c348ca4a6373dfd6881483bb3014d1ba37178d4e681aa780feab8f3cb75ec22e1273610f35c08b27ffcfddfb741c9392d3cc9d405f56e7ee00"
+
+[update]
+[update.modrinth]
+mod-id = "FK8ma0OQ"
+version = "8IVweItE"

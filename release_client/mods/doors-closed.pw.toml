@@ -1,0 +1,13 @@
+name = "Doors Closed"
+filename = "doors-closed-1.0.1+1.19.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/L49j7sQG/versions/WwWY4T57/doors-closed-1.0.1%2B1.19.4.jar"
+hash-format = "sha512"
+hash = "dfde74a70a29691bfd0bdcd645b5bd130f31041320079f3bb8d5ad071fe5c5d105d0fb96100b756d2efaa0deacceef6f87e07df07c6897b61498a63e84176584"
+
+[update]
+[update.modrinth]
+mod-id = "L49j7sQG"
+version = "WwWY4T57"

@@ -1,0 +1,13 @@
+name = "Refined Enchants"
+filename = "RefinedEnchants_V1.0.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lZA0RkYb/versions/CKYNNVpU/RefinedEnchants_V1.0.0.zip"
+hash-format = "sha512"
+hash = "9a275757c2cfac9a6f05e6c4c06cb468f4d41d9b24d57a43161b9fe573f39b42873338df6c5fa52086342e2b0c27de421d74b60c14491786254af531bdf3dbab"
+
+[update]
+[update.modrinth]
+mod-id = "lZA0RkYb"
+version = "CKYNNVpU"

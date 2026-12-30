@@ -1,0 +1,13 @@
+name = "Assorted Allays x Fresh Animations"
+filename = "Assorted Allays x FA - V.12.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/36ri01j6/versions/na6m8LKl/Assorted%20Allays%20x%20FA%20-%20V.12.0.zip"
+hash-format = "sha512"
+hash = "9d52896c6e9db06717afe92d15db33da0dc63317b17a0eb3bb7a2171d47daf31b98cc733224d6d5c0bdab286b9e948cf2757177826f6127db48b057860951f0d"
+
+[update]
+[update.modrinth]
+mod-id = "36ri01j6"
+version = "na6m8LKl"

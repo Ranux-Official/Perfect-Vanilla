@@ -1,0 +1,13 @@
+name = "Natural Charcoal"
+filename = "naturalcharcoal-1.21.1-1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/19crKDsZ/versions/GSlDg2EJ/naturalcharcoal-1.21.1-1.4.jar"
+hash-format = "sha512"
+hash = "c55a0295e528b2f3620b5fcd2f828cf54447f58376997b416a29c9e466f0f660f2589ee0b055d02c2927fd7adcd8598786d3dc26ea7710aa775ae1ee62eab50c"
+
+[update]
+[update.modrinth]
+mod-id = "19crKDsZ"
+version = "GSlDg2EJ"

@@ -1,0 +1,13 @@
+name = "Custom Credits"
+filename = "customcredits-1.21.1-2.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/GhWh8CAU/versions/ZmlIjwpD/customcredits-1.21.1-2.2.jar"
+hash-format = "sha512"
+hash = "103509c6c61b276abb93bd21d22c3147d1dd7de5b6a46f17b2d809d7d692b5c598511cf6c339aebd7af99ff8187fbdccec7b02ae04c4e8bea821f0efdb255034"
+
+[update]
+[update.modrinth]
+mod-id = "GhWh8CAU"
+version = "ZmlIjwpD"

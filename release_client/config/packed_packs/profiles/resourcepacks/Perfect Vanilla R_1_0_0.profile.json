@@ -1,0 +1,23 @@
+{
+  "locked": false,
+  "name": "Perfect Vanilla R_1.0.0",
+  "description": "",
+  "inactive": true,
+  "overrides": {},
+  "packIds": [
+    "sounds_profile",
+    "programmer_art",
+    "easyanvils:default_block_models",
+    "visualworkbench:default_block_models",
+    "musicnotification:dark_mode",
+    "subtle_effects:biome_color_water_particles",
+    "file/FA+Player-v1.1.zip",
+    "file/FA+All_Extensions-v1.10.3.zip",
+    "moonlight:merged_pack",
+    "minecraft:supporteatinganimation",
+    "fabric",
+    "continuity:glass_pane_culling_fix",
+    "continuity:default",
+    "vanilla"
+  ]
+}

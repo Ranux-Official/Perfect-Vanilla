@@ -1,0 +1,13 @@
+name = "Auto HUD"
+filename = "autohud-8.13+1.21.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/temczoTQ/versions/NMpWksgf/autohud-8.13%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "92836ca6119f8701cfa3507ba5156483cd7d2e66aeae5c00244be7e66dc0028dc32ade3d38b4125330db2b603c4017e09a6ea1e6d3ca6fe1750b2f93e0dfc1ac"
+
+[update]
+[update.modrinth]
+mod-id = "temczoTQ"
+version = "NMpWksgf"

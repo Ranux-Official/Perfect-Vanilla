@@ -1,0 +1,13 @@
+name = "Tax Free Levels"
+filename = "TaxFreeLevels-1.4.27-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jCBrrLTs/versions/wRxHFaJ8/TaxFreeLevels-1.4.27-fabric-1.21.1.jar"
+hash-format = "sha512"
+hash = "81150b36305ca7cd659df7c5b7a9a24c0288657153f7bc57cd320d24b81992d3a0c97251a335b00c49ac11b4eabd53945614ded682c9496aa459d38d03f459a9"
+
+[update]
+[update.modrinth]
+mod-id = "jCBrrLTs"
+version = "wRxHFaJ8"

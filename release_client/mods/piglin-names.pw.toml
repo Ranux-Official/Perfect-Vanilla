@@ -1,0 +1,13 @@
+name = "Piglin Names"
+filename = "piglinnames-1.21.1-1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/54plduvG/versions/Q3xnTLWp/piglinnames-1.21.1-1.6.jar"
+hash-format = "sha512"
+hash = "a0455c10d8d17cb4206da7c7ca0b6fcd79faad804c9297a8b549792e2bd3f0a966cd4d0472fb3d2bfbf07dd8a3ab1094d85fa2d10e021c30a4cac6ae3fd300ad"
+
+[update]
+[update.modrinth]
+mod-id = "54plduvG"
+version = "Q3xnTLWp"

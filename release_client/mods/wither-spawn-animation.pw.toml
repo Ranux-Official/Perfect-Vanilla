@@ -1,0 +1,13 @@
+name = "Wither Spawn Animation"
+filename = "wither-spawn-animation-FABRIC-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vr6UqBIT/versions/VJWCQy9M/wither-spawn-animation-FABRIC-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "9107ad6f8b3c261bbf50a2e953f32c26d2da78577a2510693cbf786011a81464fa7773af12668250af9268c6e78178f26f9b664aa7a2eb9166c0eab4beed53fa"
+
+[update]
+[update.modrinth]
+mod-id = "Vr6UqBIT"
+version = "VJWCQy9M"

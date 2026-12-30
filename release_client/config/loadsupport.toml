@@ -1,0 +1,6 @@
+loadFinishSound = "minecraft:ui.toast.challenge_complete"
+minMemory = 7.5
+errorTitle = "Perfect Vanilla - Not enough Java memory!"
+errorMinMemory = "Please set -Xms and -Xmx to 8192 MiB (8 GB). Max: 12288 MiB (12 GB)."
+errorCurrentMemory = "You currently have {currentMemory} GB allocated."
+memoryInfoLink = "https://github.com/vaporvee/LoadSupport/wiki/How-to-allocate-more-memory-to-your-Minecraft-instance"

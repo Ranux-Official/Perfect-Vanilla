@@ -1,0 +1,2045 @@
+[
+    {
+        "section": "Perfect Vanilla",
+        "disciplines": [
+            {
+                "discipline": "Thanks for Playing!",
+                "titles": [
+                    {
+                        "title": "Modpack Creator",
+                        "names": [
+                            "Ranux / Ranux-Official",
+                            "https://modrinth.com/user/Ranux",
+                            "https://github.com/Ranux-Official/Perfect-Vanilla"
+                        ]
+                    },
+                    {
+                        "title": "Special Thanks",
+                        "names": [
+                            "Microsoft & Mojang Studios",
+                            "The entire Minecraft community"
+                        ]
+                    },
+                    {
+                        "title": "Licenses",
+                        "names": [
+                            "Powered by Modrinth.com",
+                            "All content under respective creator licenses.",
+                            "'Perfect Vanilla' Modpack & Resource Pack - MIT License."
+                        ]
+                    },
+                    {
+                        "title": "Additional Information",
+                        "names": [
+                            "Perfect Vanilla 1.0.0",
+                            "Minecraft Fabric 1.21.1 | Fabric Loader 0.20.1",
+                            "302 Mods | 36 Resource Packs | 5 Shaders",
+                            "Introduction map coming soon..."
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "0-9",
+                "titles": [
+                    {
+                        "title": "0x000006",
+                        "names": [
+                            "Vertical Bobbing"
+                        ]
+                    },
+                    {
+                        "title": "0xCoDSnet",
+                        "names": [
+                            "RoadArchitect"
+                        ]
+                    },
+                    {
+                        "title": "1Foxy2",
+                        "names": [
+                            "More Culling"
+                        ]
+                    },
+                    {
+                        "title": "1xayd1",
+                        "names": [
+                            "Bedrock Inventory Animations"
+                        ]
+                    },
+                    {
+                        "title": "2No2Name",
+                        "names": [
+                            "Lithium"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "A",
+                "titles": [
+                    {
+                        "title": "Acarii",
+                        "names": [
+                            "YUNG's Better Dungeons",
+                            "YUNG's Better End Island",
+                            "YUNG's Better Strongholds",
+                            "YUNG's Better Witch Huts"
+                        ]
+                    },
+                    {
+                        "title": "acewins",
+                        "names": [
+                            "Stalker Creepers [FABRIC]"
+                        ]
+                    },
+                    {
+                        "title": "Adre278",
+                        "names": [
+                            "Better Block Entities"
+                        ]
+                    },
+                    {
+                        "title": "Adubbz",
+                        "names": [
+                            "GlitchCore",
+                            "Serene Seasons"
+                        ]
+                    },
+                    {
+                        "title": "Aizistral",
+                        "names": [
+                            "No Chat Reports"
+                        ]
+                    },
+                    {
+                        "title": "andre111",
+                        "names": [
+                            "Dynamic Sound Filters",
+                            "MAmbience"
+                        ]
+                    },
+                    {
+                        "title": "Apollo",
+                        "names": [
+                            "Lithostitched",
+                            "Terralith"
+                        ]
+                    },
+                    {
+                        "title": "AREKKUZZERA",
+                        "names": [
+                            "ImmersiveThunder: Reforged"
+                        ]
+                    },
+                    {
+                        "title": "artemisSystem",
+                        "names": [
+                            "Better Climbing"
+                        ]
+                    },
+                    {
+                        "title": "astei",
+                        "names": [
+                            "Krypton"
+                        ]
+                    },
+                    {
+                        "title": "Aton-Kish",
+                        "names": [
+                            "Your Reputation (Jade)"
+                        ]
+                    },
+                    {
+                        "title": "axieum",
+                        "names": [
+                            "Auth Me"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "B",
+                "titles": [
+                    {
+                        "title": "BasiqueEvangelist",
+                        "names": [
+                            "oωo (owo-lib)"
+                        ]
+                    },
+                    {
+                        "title": "bebebea_loste",
+                        "names": [
+                            "Explorify",
+                            "Geophilic",
+                            "Hearths"
+                        ]
+                    },
+                    {
+                        "title": "bigenergy",
+                        "names": [
+                            "Achievements Optimizer"
+                        ]
+                    },
+                    {
+                        "title": "blackd",
+                        "names": [
+                            "Inventory Profiles Next",
+                            "libIPN"
+                        ]
+                    },
+                    {
+                        "title": "BlayTheNinth",
+                        "names": [
+                            "Balm",
+                            "Forgiving Void",
+                            "NetherPortalFix"
+                        ]
+                    },
+                    {
+                        "title": "Blodhgarm",
+                        "names": [
+                            "Door Knocking",
+                            "oωo (owo-lib)"
+                        ]
+                    },
+                    {
+                        "title": "bo_bo",
+                        "names": [
+                            "Golem Spawn Animation",
+                            "Golem Spawn Fix",
+                            "Wither Spawn Animation"
+                        ]
+                    },
+                    {
+                        "title": "boyonk",
+                        "names": [
+                            "Cliff Face",
+                            "MC-258859",
+                            "Persistent Parrots"
+                        ]
+                    },
+                    {
+                        "title": "bre2el",
+                        "names": [
+                            "FPS Reducer"
+                        ]
+                    },
+                    {
+                        "title": "bunnua",
+                        "names": [
+                            "Windy"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "C",
+                "titles": [
+                    {
+                        "title": "Cardistymo",
+                        "names": [
+                            "Wavey Capes"
+                        ]
+                    },
+                    {
+                        "title": "Cartrigger",
+                        "names": [
+                            "Better Biome Reblend"
+                        ]
+                    },
+                    {
+                        "title": "Cassian",
+                        "names": [
+                            "MRU"
+                        ]
+                    },
+                    {
+                        "title": "CassieNya",
+                        "names": [
+                            "Horse Buff"
+                        ]
+                    },
+                    {
+                        "title": "catboybinary",
+                        "names": [
+                            "Immersive UI",
+                            "ShatterLib | OctoLib"
+                        ]
+                    },
+                    {
+                        "title": "catter1",
+                        "names": [
+                            "Terralith"
+                        ]
+                    },
+                    {
+                        "title": "celeste",
+                        "names": [
+                            "Female Gender Mod"
+                        ]
+                    },
+                    {
+                        "title": "CG360",
+                        "names": [
+                            "Bridging Mod"
+                        ]
+                    },
+                    {
+                        "title": "chrrs",
+                        "names": [
+                            "Redstone Sound Slider"
+                        ]
+                    },
+                    {
+                        "title": "chyzman",
+                        "names": [
+                            "oωo (owo-lib)"
+                        ]
+                    },
+                    {
+                        "title": "CircuitLord",
+                        "names": [
+                            "Reactive Music"
+                        ]
+                    },
+                    {
+                        "title": "coderbot",
+                        "names": [
+                            "Iris Shaders"
+                        ]
+                    },
+                    {
+                        "title": "cola98765",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "comp500",
+                        "names": [
+                            "MixinTrace"
+                        ]
+                    },
+                    {
+                        "title": "confusingfool93",
+                        "names": [
+                            "Omnidirectional Movement"
+                        ]
+                    },
+                    {
+                        "title": "coolGi",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "Corosus",
+                        "names": [
+                            "CoroUtil",
+                            "What Are They Up To (Watut)"
+                        ]
+                    },
+                    {
+                        "title": "creativemd",
+                        "names": [
+                            "AmbientSounds",
+                            "CreativeCore",
+                            "ItemPhysic"
+                        ]
+                    },
+                    {
+                        "title": "Crendgrim",
+                        "names": [
+                            "Auto HUD",
+                            "Dynamic Crosshair",
+                            "Dynamic Crosshair Compat"
+                        ]
+                    },
+                    {
+                        "title": "CrystalSpider",
+                        "names": [
+                            "Cobweb",
+                            "Pyrotechnic Elytra",
+                            "Torch hit!"
+                        ]
+                    },
+                    {
+                        "title": "cseden",
+                        "names": [
+                            "Better Block Entities"
+                        ]
+                    },
+                    {
+                        "title": "curryducker",
+                        "names": [
+                            "Separated Leaves"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "D",
+                "titles": [
+                    {
+                        "title": "Darkhax",
+                        "names": [
+                            "AttributeFix",
+                            "Bookshelf",
+                            "Enchantment Descriptions",
+                            "Prickle"
+                        ]
+                    },
+                    {
+                        "title": "decce6",
+                        "names": [
+                            "Ixeris"
+                        ]
+                    },
+                    {
+                        "title": "DeDiamondPro",
+                        "names": [
+                            "Resourcify"
+                        ]
+                    },
+                    {
+                        "title": "DerpDerpling",
+                        "names": [
+                            "Immersive Hotbar"
+                        ]
+                    },
+                    {
+                        "title": "DerToaster98",
+                        "names": [
+                            "Geckolib"
+                        ]
+                    },
+                    {
+                        "title": "dianliang233",
+                        "names": [
+                            "Hey Wiki"
+                        ]
+                    },
+                    {
+                        "title": "dopadream",
+                        "names": [
+                            "Brainier Bees"
+                        ]
+                    },
+                    {
+                        "title": "douira",
+                        "names": [
+                            "Sodium"
+                        ]
+                    },
+                    {
+                        "title": "Drullkus",
+                        "names": [
+                            "YUNG's API",
+                            "YUNG's Better Desert Temples",
+                            "YUNG's Better Dungeons",
+                            "YUNG's Better End Island",
+                            "YUNG's Better Jungle Temples",
+                            "YUNG's Better Mineshafts",
+                            "YUNG's Better Ocean Monuments",
+                            "YUNG's Better Strongholds",
+                            "YUNG's Better Witch Huts"
+                        ]
+                    },
+                    {
+                        "title": "duplexsystem",
+                        "names": [
+                            "Concurrent Chunk Management Engine (Fabric)"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "E",
+                "titles": [
+                    {
+                        "title": "edward3h",
+                        "names": [
+                            "Worn Path"
+                        ]
+                    },
+                    {
+                        "title": "ElocinDev",
+                        "names": [
+                            "DEUF Refabricated"
+                        ]
+                    },
+                    {
+                        "title": "embeddedt",
+                        "names": [
+                            "ModernFix"
+                        ]
+                    },
+                    {
+                        "title": "EMD123",
+                        "names": [
+                            "Allay Upgrades"
+                        ]
+                    },
+                    {
+                        "title": "enchanted-games",
+                        "names": [
+                            "Particle Interactions"
+                        ]
+                    },
+                    {
+                        "title": "enjarai",
+                        "names": [
+                            "CICADA",
+                            "Show Me Your Skin!"
+                        ]
+                    },
+                    {
+                        "title": "epic_oreo",
+                        "names": [
+                            "Highlight"
+                        ]
+                    },
+                    {
+                        "title": "Estecka",
+                        "names": [
+                            "Doors Closed",
+                            "Nocturnal Bats"
+                        ]
+                    },
+                    {
+                        "title": "evanbones",
+                        "names": [
+                            "Shadow Drop"
+                        ]
+                    },
+                    {
+                        "title": "Ezzenix",
+                        "names": [
+                            "Chat Animation [Smooth Chat]"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "F",
+                "titles": [
+                    {
+                        "title": "fewizz",
+                        "names": [
+                            "Crawl"
+                        ]
+                    },
+                    {
+                        "title": "FinnDog_123",
+                        "names": [
+                            "MES - Moog's End Structures",
+                            "MMV - Moog's Missing Villages",
+                            "MNS - Moog's Nether Structures",
+                            "Moog's Structure Lib (moogs_structures)",
+                            "MSS - Moog's Soaring Structures",
+                            "MTR - Moog's Temples Reimagined",
+                            "MVS - Moog's Voyager Structures"
+                        ]
+                    },
+                    {
+                        "title": "fishstiz",
+                        "names": [
+                            "Packed Packs"
+                        ]
+                    },
+                    {
+                        "title": "FlashyReese",
+                        "names": [
+                            "Reese's Sodium Options"
+                        ]
+                    },
+                    {
+                        "title": "Forstride",
+                        "names": [
+                            "Serene Seasons"
+                        ]
+                    },
+                    {
+                        "title": "Fourmisain",
+                        "names": [
+                            "Axes Are Weapons",
+                            "Tax Free Levels"
+                        ]
+                    },
+                    {
+                        "title": "frankV",
+                        "names": [
+                            "Better Safe Bed"
+                        ]
+                    },
+                    {
+                        "title": "FusionSwarly",
+                        "names": [
+                            "Structure Dependent Music"
+                        ]
+                    },
+                    {
+                        "title": "Fuzs",
+                        "names": [
+                            "Cut Through",
+                            "Easy Anvils",
+                            "Forge Config API Port",
+                            "Leaves Be Gone",
+                            "Overflowing Bars",
+                            "Puzzles Lib",
+                            "Visual Workbench"
+                        ]
+                    },
+                    {
+                        "title": "FX",
+                        "names": [
+                            "More Culling"
+                        ]
+                    },
+                    {
+                        "title": "fzzyhmstrs",
+                        "names": [
+                            "Fzzy Config",
+                            "Particle Core"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "G",
+                "titles": [
+                    {
+                        "title": "Gecko",
+                        "names": [
+                            "Geckolib"
+                        ]
+                    },
+                    {
+                        "title": "GirlInPurple",
+                        "names": [
+                            "Horse Buff"
+                        ]
+                    },
+                    {
+                        "title": "glisco",
+                        "names": [
+                            "oωo (owo-lib)"
+                        ]
+                    },
+                    {
+                        "title": "gniftygnome",
+                        "names": [
+                            "Mod Menu"
+                        ]
+                    },
+                    {
+                        "title": "Goby56",
+                        "names": [
+                            "Wakes"
+                        ]
+                    },
+                    {
+                        "title": "GoryMoon",
+                        "names": [
+                            "You Died"
+                        ]
+                    },
+                    {
+                        "title": "Grayray75",
+                        "names": [
+                            "NoRecipeBook"
+                        ]
+                    },
+                    {
+                        "title": "Grend",
+                        "names": [
+                            "Advancement Plaques",
+                            "Iceberg",
+                            "Item Borders",
+                            "Item Highlighter",
+                            "Legendary Tooltips",
+                            "Prism"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "H",
+                "titles": [
+                    {
+                        "title": "halfstorm",
+                        "names": [
+                            "Stormie's Spiders"
+                        ]
+                    },
+                    {
+                        "title": "haykam",
+                        "names": [
+                            "Debrand"
+                        ]
+                    },
+                    {
+                        "title": "henkelmax",
+                        "names": [
+                            "Camera Utils",
+                            "Sound Physics Remastered"
+                        ]
+                    },
+                    {
+                        "title": "Hoponopono",
+                        "names": [
+                            "Hopo Better Ruined Portals"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "I",
+                "titles": [
+                    {
+                        "title": "IMB11",
+                        "names": [
+                            "MRU",
+                            "Sounds"
+                        ]
+                    },
+                    {
+                        "title": "IMS",
+                        "names": [
+                            "Iris Shaders",
+                            "Sodium"
+                        ]
+                    },
+                    {
+                        "title": "ishland",
+                        "names": [
+                            "Concurrent Chunk Management Engine (Fabric)",
+                            "ScalableLux"
+                        ]
+                    },
+                    {
+                        "title": "isxander",
+                        "names": [
+                            "Debugify",
+                            "YetAnotherConfigLib (YACL)",
+                            "Zoomify (Zoom)"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "J",
+                "titles": [
+                    {
+                        "title": "JackFred",
+                        "names": [
+                            "Chest Tracker"
+                        ]
+                    },
+                    {
+                        "title": "jamalam",
+                        "names": [
+                            "JamLib",
+                            "RightClickHarvest"
+                        ]
+                    },
+                    {
+                        "title": "jaredlll08",
+                        "names": [
+                            "Ambient Environment"
+                        ]
+                    },
+                    {
+                        "title": "JayemCeekay",
+                        "names": [
+                            "BetterGrassify"
+                        ]
+                    },
+                    {
+                        "title": "jckf",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "jellysquid3",
+                        "names": [
+                            "Lithium",
+                            "Sodium"
+                        ]
+                    },
+                    {
+                        "title": "Jerozgen",
+                        "names": [
+                            "Language Reload"
+                        ]
+                    },
+                    {
+                        "title": "jeseibel",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "Jomlom",
+                        "names": [
+                            "JamLib",
+                            "RightClickHarvest"
+                        ]
+                    },
+                    {
+                        "title": "joshieman",
+                        "names": [
+                            "MES - Moog's End Structures",
+                            "MVS - Moog's Voyager Structures"
+                        ]
+                    },
+                    {
+                        "title": "JuleWernVVP",
+                        "names": [
+                            "Cardiac"
+                        ]
+                    },
+                    {
+                        "title": "Jummit",
+                        "names": [
+                            "Better Nether Map"
+                        ]
+                    },
+                    {
+                        "title": "JustAlittleWolf",
+                        "names": [
+                            "Centered Crosshair",
+                            "Smooth Scrolling Refurbished"
+                        ]
+                    },
+                    {
+                        "title": "Juuz",
+                        "names": [
+                            "Architectury API"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "K",
+                "titles": [
+                    {
+                        "title": "Kaddicus",
+                        "names": [
+                            "Accurate Block Placement Reborn"
+                        ]
+                    },
+                    {
+                        "title": "Karnatour",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "katietheqt",
+                        "names": [
+                            "Exordium"
+                        ]
+                    },
+                    {
+                        "title": "Keksuccino",
+                        "names": [
+                            "Drippy Loading Screen",
+                            "FancyMenu",
+                            "Konkrete",
+                            "Melody"
+                        ]
+                    },
+                    {
+                        "title": "Khajiitos",
+                        "names": [
+                            "World Play Time"
+                        ]
+                    },
+                    {
+                        "title": "kirillirik",
+                        "names": [
+                            "Bedrodium"
+                        ]
+                    },
+                    {
+                        "title": "KlashRaick",
+                        "names": [
+                            "Particle Effects"
+                        ]
+                    },
+                    {
+                        "title": "KosmoMoustache",
+                        "names": [
+                            "Music Notification"
+                        ]
+                    },
+                    {
+                        "title": "KostromDan",
+                        "names": [
+                            "Crash Assistant"
+                        ]
+                    },
+                    {
+                        "title": "kovrik337",
+                        "names": [
+                            "Inventory Particles"
+                        ]
+                    },
+                    {
+                        "title": "KyoSleep",
+                        "names": [
+                            "Geckolib"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "L",
+                "titles": [
+                    {
+                        "title": "LambdAurora",
+                        "names": [
+                            "LambDynamicLights - Dynamic Lights"
+                        ]
+                    },
+                    {
+                        "title": "LarsMans",
+                        "names": [
+                            "Separated Leaves"
+                        ]
+                    },
+                    {
+                        "title": "larvey",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "legobmw99",
+                        "names": [
+                            "Better Than Mending"
+                        ]
+                    },
+                    {
+                        "title": "LGatodu47",
+                        "names": [
+                            "Screenshot Viewer"
+                        ]
+                    },
+                    {
+                        "title": "limesplatus",
+                        "names": [
+                            "True Ending - Ender Dragon Overhaul",
+                            "Typewriter Day Counter"
+                        ]
+                    },
+                    {
+                        "title": "LizardOfOz",
+                        "names": [
+                            "Inventorio"
+                        ]
+                    },
+                    {
+                        "title": "LizIsTired",
+                        "names": [
+                            "Cave Dust"
+                        ]
+                    },
+                    {
+                        "title": "LopyMine",
+                        "names": [
+                            "Collision Fix",
+                            "Inventory Particles",
+                            "MossyLib",
+                            "Particle Effects"
+                        ]
+                    },
+                    {
+                        "title": "lukidonu",
+                        "names": [
+                            "Luki's Ancient Cities",
+                            "Luki's Grand Capitals"
+                        ]
+                    },
+                    {
+                        "title": "lullaby",
+                        "names": [
+                            "Clumps"
+                        ]
+                    },
+                    {
+                        "title": "Lunade",
+                        "names": [
+                            "Luna Slimes"
+                        ]
+                    },
+                    {
+                        "title": "LunaPixelStudios",
+                        "names": [
+                            "Cut Through",
+                            "DEUF Refabricated",
+                            "Easy Anvils",
+                            "Leaves Be Gone",
+                            "Overflowing Bars",
+                            "Visual Workbench"
+                        ]
+                    },
+                    {
+                        "title": "Lupin",
+                        "names": [
+                            "Medieval Buildings",
+                            "Medieval Buildings [Nether Edition]"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "M",
+                "titles": [
+                    {
+                        "title": "maDU59_",
+                        "names": [
+                            "Fancy World Animations [FWA]"
+                        ]
+                    },
+                    {
+                        "title": "malte0811",
+                        "names": [
+                            "FerriteCore"
+                        ]
+                    },
+                    {
+                        "title": "mao06",
+                        "names": [
+                            "Rotten Flesh Leather"
+                        ]
+                    },
+                    {
+                        "title": "Mat0u5",
+                        "names": [
+                            "Advancement Plaques",
+                            "Iceberg",
+                            "Item Borders",
+                            "Item Highlighter",
+                            "Legendary Tooltips",
+                            "Prism"
+                        ]
+                    },
+                    {
+                        "title": "MaxNeedsSnacks",
+                        "names": [
+                            "Architectury API"
+                        ]
+                    },
+                    {
+                        "title": "mazik",
+                        "names": [
+                            "Windy"
+                        ]
+                    },
+                    {
+                        "title": "mchorse",
+                        "names": [
+                            "Geckolib"
+                        ]
+                    },
+                    {
+                        "title": "MehVahdJukaar",
+                        "names": [
+                            "Amendments",
+                            "Fast Paintings",
+                            "Model Gap Fix",
+                            "Moonlight Lib",
+                            "Smarter Farmers (farmers replant)"
+                        ]
+                    },
+                    {
+                        "title": "MincraftEinstein",
+                        "names": [
+                            "Subtle Effects"
+                        ]
+                    },
+                    {
+                        "title": "Minenash",
+                        "names": [
+                            "Pocketwatch"
+                        ]
+                    },
+                    {
+                        "title": "Mirsario",
+                        "names": [
+                            "Camera Overhaul"
+                        ]
+                    },
+                    {
+                        "title": "modmuss50",
+                        "names": [
+                            "Fabric API",
+                            "Fabric Language Kotlin",
+                            "Mod Menu"
+                        ]
+                    },
+                    {
+                        "title": "Morippi",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "Motschen",
+                        "names": [
+                            "Blur+",
+                            "MidnightLib"
+                        ]
+                    },
+                    {
+                        "title": "MovTery",
+                        "names": [
+                            "Better F1 Reborn"
+                        ]
+                    },
+                    {
+                        "title": "Mrbysco",
+                        "names": [
+                            "Durability Notifier"
+                        ]
+                    },
+                    {
+                        "title": "mrlemonhog",
+                        "names": [
+                            "AFK Camera"
+                        ]
+                    },
+                    {
+                        "title": "mrmelon54",
+                        "names": [
+                            "Draggable Lists"
+                        ]
+                    },
+                    {
+                        "title": "MrSam7K",
+                        "names": [
+                            "Splash Changer"
+                        ]
+                    },
+                    {
+                        "title": "MrY",
+                        "names": [
+                            "Water Trail"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "N",
+                "titles": [
+                    {
+                        "title": "naqaden",
+                        "names": [
+                            "Mobs On Rails"
+                        ]
+                    },
+                    {
+                        "title": "nice.john",
+                        "names": [
+                            "Streams Reflowing"
+                        ]
+                    },
+                    {
+                        "title": "NoobTrieu",
+                        "names": [
+                            "Reimagined Intro v4"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "O",
+                "titles": [
+                    {
+                        "title": "OutcastMaya",
+                        "names": [
+                            "Shield Fixes"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "P",
+                "titles": [
+                    {
+                        "title": "Patbox",
+                        "names": [
+                            "Better Nether Map",
+                            "Text Placeholder API"
+                        ]
+                    },
+                    {
+                        "title": "Pelotrio",
+                        "names": [
+                            "Entity Culling"
+                        ]
+                    },
+                    {
+                        "title": "Pepper_Bell",
+                        "names": [
+                            "Continuity"
+                        ]
+                    },
+                    {
+                        "title": "PhantomEye",
+                        "names": [
+                            "Separated Leaves"
+                        ]
+                    },
+                    {
+                        "title": "PieKing1215",
+                        "names": [
+                            "InvMove",
+                            "InvMoveCompats"
+                        ]
+                    },
+                    {
+                        "title": "PigCart",
+                        "names": [
+                            "Cosy Critters & Creepy Crawlies",
+                            "Particle Rain"
+                        ]
+                    },
+                    {
+                        "title": "PinkGoosik",
+                        "names": [
+                            "Eating Animation",
+                            "Visuality"
+                        ]
+                    },
+                    {
+                        "title": "Plantkillable",
+                        "names": [
+                            "Amendments"
+                        ]
+                    },
+                    {
+                        "title": "Player7457",
+                        "names": [
+                            "Fabric API",
+                            "Fabric Language Kotlin"
+                        ]
+                    },
+                    {
+                        "title": "playsi_",
+                        "names": [
+                            "AFK Camera"
+                        ]
+                    },
+                    {
+                        "title": "Potota",
+                        "names": [
+                            "Break Free"
+                        ]
+                    },
+                    {
+                        "title": "Prospector",
+                        "names": [
+                            "Mod Menu"
+                        ]
+                    },
+                    {
+                        "title": "PuckiSilver",
+                        "names": [
+                            "Keep Some Inventory"
+                        ]
+                    },
+                    {
+                        "title": "pupnewfster",
+                        "names": [
+                            "Female Gender Mod"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "Q",
+                "titles": [
+                    {
+                        "title": "Quplet",
+                        "names": [
+                            "Fixed Villager Trades",
+                            "No Shield Delay"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "R",
+                "titles": [
+                    {
+                        "title": "ramidzkh",
+                        "names": [
+                            "Fabrishot"
+                        ]
+                    },
+                    {
+                        "title": "Ran",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "RaphiMC",
+                        "names": [
+                            "ImmediatelyFast"
+                        ]
+                    },
+                    {
+                        "title": "RedLime",
+                        "names": [
+                            "Detail Armor Bar"
+                        ]
+                    },
+                    {
+                        "title": "replaceitem",
+                        "names": [
+                            "Symbol Chat"
+                        ]
+                    },
+                    {
+                        "title": "revvilo",
+                        "names": [
+                            "No Shield Delay"
+                        ]
+                    },
+                    {
+                        "title": "rhm176.",
+                        "names": [
+                            "Detail Armor Bar Compat"
+                        ]
+                    },
+                    {
+                        "title": "rjwaslive",
+                        "names": [
+                            "Modefite - Item Definition Backport"
+                        ]
+                    },
+                    {
+                        "title": "robotkoer",
+                        "names": [
+                            "No Chat Reports"
+                        ]
+                    },
+                    {
+                        "title": "Roundaround",
+                        "names": [
+                            "Volume Fix"
+                        ]
+                    },
+                    {
+                        "title": "RubixDev",
+                        "names": [
+                            "Inventorio",
+                            "YARRP"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "S",
+                "titles": [
+                    {
+                        "title": "s809",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "schwar",
+                        "names": [
+                            "Accurate Block Placement Reborn"
+                        ]
+                    },
+                    {
+                        "title": "Serilum",
+                        "names": [
+                            "Advancement Screenshot",
+                            "Areas",
+                            "Better Spawner Control",
+                            "Bogged Spawn",
+                            "Breeze Spawn",
+                            "Collective",
+                            "Custom Credits",
+                            "Hide Experimental Warning",
+                            "Inventory Totem",
+                            "Natural Charcoal",
+                            "No Animal Tempt Delay",
+                            "Passive Shield",
+                            "Piglin Names",
+                            "Random Sheep Colours",
+                            "Random Shulker Colours",
+                            "Random Village Names",
+                            "Skeleton Horse Spawn",
+                            "Stack Refill",
+                            "Starter Kit",
+                            "Stray Spawn",
+                            "Thorny Bush Protection",
+                            "Tree Harvester",
+                            "Villager Names",
+                            "Welcome Message",
+                            "Zombie Horse Spawn"
+                        ]
+                    },
+                    {
+                        "title": "settingdust",
+                        "names": [
+                            "Kiwi 🥝",
+                            "Snow! Real Magic! ⛄"
+                        ]
+                    },
+                    {
+                        "title": "shadowmaster435",
+                        "names": [
+                            "Biome Particle Weather"
+                        ]
+                    },
+                    {
+                        "title": "shedaniel",
+                        "names": [
+                            "Cloth Config API",
+                            "Roughly Enough Items (REI)",
+                            "Your Options Shall Be Respected (YOSBR)"
+                        ]
+                    },
+                    {
+                        "title": "SHXRKIE",
+                        "names": [
+                            "Cut Through",
+                            "Leaves Be Gone"
+                        ]
+                    },
+                    {
+                        "title": "sleeptalker",
+                        "names": [
+                            "Withering Heights: Revamped Wither"
+                        ]
+                    },
+                    {
+                        "title": "SmushyTaco",
+                        "names": [
+                            "Low Fire Reborn"
+                        ]
+                    },
+                    {
+                        "title": "Snownee",
+                        "names": [
+                            "Jade 🔍",
+                            "Kiwi 🥝",
+                            "Snow! Real Magic! ⛄"
+                        ]
+                    },
+                    {
+                        "title": "Socolio",
+                        "names": [
+                            "Better Third Person"
+                        ]
+                    },
+                    {
+                        "title": "Space Walker",
+                        "names": [
+                            "Alternate Current"
+                        ]
+                    },
+                    {
+                        "title": "SpacEagle17",
+                        "names": [
+                            "Euphoria Patches"
+                        ]
+                    },
+                    {
+                        "title": "squeek502",
+                        "names": [
+                            "AppleSkin"
+                        ]
+                    },
+                    {
+                        "title": "SSKirillSS",
+                        "names": [
+                            "Cardiac",
+                            "Immersive UI",
+                            "ShatterLib | OctoLib"
+                        ]
+                    },
+                    {
+                        "title": "Starmute",
+                        "names": [
+                            "Terralith"
+                        ]
+                    },
+                    {
+                        "title": "SteveKunG",
+                        "names": [
+                            "Fish No Stuck",
+                            "Squid No Glitch"
+                        ]
+                    },
+                    {
+                        "title": "StyStatic",
+                        "names": [
+                            "Tilt Break (Old Damage Tilting)"
+                        ]
+                    },
+                    {
+                        "title": "Superkat32",
+                        "names": [
+                            "Explosive Enhancement"
+                        ]
+                    },
+                    {
+                        "title": "SuperMartijn642",
+                        "names": [
+                            "Durability Tooltip",
+                            "Papyrus Config Library"
+                        ]
+                    },
+                    {
+                        "title": "supersaiyansubtlety",
+                        "names": [
+                            "Economical Villager Trading"
+                        ]
+                    },
+                    {
+                        "title": "Syfe",
+                        "names": [
+                            "Auditory Continued"
+                        ]
+                    },
+                    {
+                        "title": "sylvxa",
+                        "names": [
+                            "PetProtect"
+                        ]
+                    },
+                    {
+                        "title": "Syrikal",
+                        "names": [
+                            "Better Nether Map"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "T",
+                "titles": [
+                    {
+                        "title": "Tasuposed",
+                        "names": [
+                            "Audition"
+                        ]
+                    },
+                    {
+                        "title": "TeraBuildsStuff",
+                        "names": [
+                            "YUNG's Better Desert Temples",
+                            "YUNG's Better Jungle Temples",
+                            "YUNG's Better Ocean Monuments"
+                        ]
+                    },
+                    {
+                        "title": "Terrunic",
+                        "names": [
+                            "Shadow Drop"
+                        ]
+                    },
+                    {
+                        "title": "ThatGravyBoat",
+                        "names": [
+                            "Highlight"
+                        ]
+                    },
+                    {
+                        "title": "TheCSDev",
+                        "names": [
+                            "Better Statistics Screen",
+                            "TCDCommons API"
+                        ]
+                    },
+                    {
+                        "title": "TheEnderCore",
+                        "names": [
+                            "Subtle Effects"
+                        ]
+                    },
+                    {
+                        "title": "TheIllusiveC4",
+                        "names": [
+                            "Cherished Worlds"
+                        ]
+                    },
+                    {
+                        "title": "theoness1",
+                        "names": [
+                            "Eating Animation"
+                        ]
+                    },
+                    {
+                        "title": "ThePoultryMan",
+                        "names": [
+                            "Crops Love Rain"
+                        ]
+                    },
+                    {
+                        "title": "thexaero",
+                        "names": [
+                            "Xaero's Minimap",
+                            "Xaero's World Map"
+                        ]
+                    },
+                    {
+                        "title": "thosea",
+                        "names": [
+                            "BadOptimizations"
+                        ]
+                    },
+                    {
+                        "title": "Tigercrl",
+                        "names": [
+                            "No Realms Button"
+                        ]
+                    },
+                    {
+                        "title": "TimmyChips",
+                        "names": [
+                            "Modefite - Item Definition Backport"
+                        ]
+                    },
+                    {
+                        "title": "tinytransfem",
+                        "names": [
+                            "Anvil Never Too Expensive"
+                        ]
+                    },
+                    {
+                        "title": "Tomate0613",
+                        "names": [
+                            "Boids"
+                        ]
+                    },
+                    {
+                        "title": "TomTheFurry",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "TonimatasDEV",
+                        "names": [
+                            "Packet Fixer"
+                        ]
+                    },
+                    {
+                        "title": "TorNato",
+                        "names": [
+                            "Drop Spread 2"
+                        ]
+                    },
+                    {
+                        "title": "tr7zw",
+                        "names": [
+                            "3D Skin Layers",
+                            "Entity Culling",
+                            "Exordium",
+                            "First-person Model",
+                            "Not Enough Animations",
+                            "Wavey Capes"
+                        ]
+                    },
+                    {
+                        "title": "Traben",
+                        "names": [
+                            "[EMF] Entity Model Features",
+                            "[ESF] Entity Sound Features",
+                            "[ETF] Entity Texture Features",
+                            "Entity Pin Cushions"
+                        ]
+                    },
+                    {
+                        "title": "Tslat",
+                        "names": [
+                            "Geckolib"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "U",
+                "titles": [
+                    {
+                        "title": "UltimatChamp",
+                        "names": [
+                            "BetterGrassify"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "V",
+                "titles": [
+                    {
+                        "title": "vaporvee",
+                        "names": [
+                            "Load Support"
+                        ]
+                    },
+                    {
+                        "title": "vicisacat",
+                        "names": [
+                            "Entity Culling"
+                        ]
+                    },
+                    {
+                        "title": "VidTu",
+                        "names": [
+                            "Bedrodium",
+                            "Ksyxis"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "W",
+                "titles": [
+                    {
+                        "title": "Walksy",
+                        "names": [
+                            "Shield Fixes",
+                            "WalksyLib"
+                        ]
+                    },
+                    {
+                        "title": "Walls",
+                        "names": [
+                            "Nightosphere"
+                        ]
+                    },
+                    {
+                        "title": "way2muchnoise",
+                        "names": [
+                            "Better Advancements"
+                        ]
+                    },
+                    {
+                        "title": "weboyee",
+                        "names": [
+                            "Muddy World"
+                        ]
+                    },
+                    {
+                        "title": "Wildfire",
+                        "names": [
+                            "Female Gender Mod"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "X",
+                "titles": [
+                    {
+                        "title": "xelbayria",
+                        "names": [
+                            "Moonlight Lib"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "Y",
+                "titles": [
+                    {
+                        "title": "YaLTeR",
+                        "names": [
+                            "Mouse Tweaks"
+                        ]
+                    },
+                    {
+                        "title": "yeshi__",
+                        "names": [
+                            "Distant Horizons"
+                        ]
+                    },
+                    {
+                        "title": "YourDailyModder",
+                        "names": [
+                            "YDM's Weapon Master"
+                        ]
+                    },
+                    {
+                        "title": "YUNGNICKYOUNG",
+                        "names": [
+                            "YUNG's API",
+                            "YUNG's Better Desert Temples",
+                            "YUNG's Better Dungeons",
+                            "YUNG's Better End Island",
+                            "YUNG's Better Jungle Temples",
+                            "YUNG's Better Mineshafts",
+                            "YUNG's Better Ocean Monuments",
+                            "YUNG's Better Strongholds",
+                            "YUNG's Better Witch Huts"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "Z",
+                "titles": [
+                    {
+                        "title": "ZhuRuoLing",
+                        "names": [
+                            "Startup Time"
+                        ]
+                    },
+                    {
+                        "title": "ZigyTheBird",
+                        "names": [
+                            "Geckolib"
+                        ]
+                    },
+                    {
+                        "title": "ZsoltMolnarrr",
+                        "names": [
+                            "Structure Pool API",
+                            "Village Taverns (RPG Series)"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "Resourcepacks",
+                "titles": [
+                    {
+                        "title": "Agente_511",
+                        "names": [
+                            "Fancy Beds"
+                        ]
+                    },
+                    {
+                        "title": "ALYBH",
+                        "names": [
+                            "Rainbow Enchantment Glint"
+                        ]
+                    },
+                    {
+                        "title": "bebebea_loste",
+                        "names": [
+                            "(Bee's) Fancy Crops"
+                        ]
+                    },
+                    {
+                        "title": "Braytonks, _Hellay, shbashi, cyber",
+                        "names": [
+                            "Fresh Food"
+                        ]
+                    },
+                    {
+                        "title": "ewanhowell5195",
+                        "names": [
+                            "Better Bows"
+                        ]
+                    },
+                    {
+                        "title": "Fogg05, StarCloudDream",
+                        "names": [
+                            "CozyUI+"
+                        ]
+                    },
+                    {
+                        "title": "FreshLX",
+                        "names": [
+                            "Fresh Animations",
+                            "Fresh Animations: Extensions",
+                            "Fresh Animations: Player Extension"
+                        ]
+                    },
+                    {
+                        "title": "Futureazoo",
+                        "names": [
+                            "Blinking Ender Eyes"
+                        ]
+                    },
+                    {
+                        "title": "Fyoncle",
+                        "names": [
+                            "Fyoncle's 3D Trims"
+                        ]
+                    },
+                    {
+                        "title": "GeForceLegend",
+                        "names": [
+                            "3D Default"
+                        ]
+                    },
+                    {
+                        "title": "GillsBills",
+                        "names": [
+                            "Assorted Allays (200+ Allays)",
+                            "Assorted Allays x Fresh Animations",
+                            "Assorted Foxes",
+                            "Assorted Frogs",
+                            "Assorted Frogs x Fresh Animations",
+                            "Assorted Wardens"
+                        ]
+                    },
+                    {
+                        "title": "gitq",
+                        "names": [
+                            "Animated Ore"
+                        ]
+                    },
+                    {
+                        "title": "Jacosvaldo",
+                        "names": [
+                            "Better Enchanting Table",
+                            "Enchanting Table Magic Circle"
+                        ]
+                    },
+                    {
+                        "title": "JoeFly",
+                        "names": [
+                            "Cubic Sun & Moon"
+                        ]
+                    },
+                    {
+                        "title": "lukidonu",
+                        "names": [
+                            "Creepers Refreshed"
+                        ]
+                    },
+                    {
+                        "title": "MintyJank, Barna",
+                        "names": [
+                            "Icons Removed ADS"
+                        ]
+                    },
+                    {
+                        "title": "MistaThing",
+                        "names": [
+                            "MistaThing's Groovy Music Discs"
+                        ]
+                    },
+                    {
+                        "title": "MrFabichGM",
+                        "names": [
+                            "More Piglins with Fresh Animations"
+                        ]
+                    },
+                    {
+                        "title": "Naku",
+                        "names": [
+                            "Enhanced Boss Bars"
+                        ]
+                    },
+                    {
+                        "title": "Owehttamy",
+                        "names": [
+                            "Vocal Villagers"
+                        ]
+                    },
+                    {
+                        "title": "palettemc",
+                        "names": [
+                            "Animated Items"
+                        ]
+                    },
+                    {
+                        "title": "Reijvi",
+                        "names": [
+                            "Torches Reimagined"
+                        ]
+                    },
+                    {
+                        "title": "Tec",
+                        "names": [
+                            "Fire Rekindled",
+                            "Rekindled CTM"
+                        ]
+                    },
+                    {
+                        "title": "Traben",
+                        "names": [
+                            "Traben's 3D armor models"
+                        ]
+                    },
+                    {
+                        "title": "Vixel",
+                        "names": [
+                            "Refined Enchants"
+                        ]
+                    },
+                    {
+                        "title": "xSpinHDx",
+                        "names": [
+                            "IPTM (Improved Tool Models)"
+                        ]
+                    },
+                    {
+                        "title": "Zartrix, mr_ch0c0late",
+                        "names": [
+                            "Icons"
+                        ]
+                    }
+                ]
+            },
+            {
+                "discipline": "Shaderpacks",
+                "titles": [
+                    {
+                        "title": "CaptTatsu",
+                        "names": [
+                            "BSL Shaders"
+                        ]
+                    },
+                    {
+                        "title": "EminGT",
+                        "names": [
+                            "Complementary Shaders - Unbound"
+                        ]
+                    },
+                    {
+                        "title": "gri573",
+                        "names": [
+                            "Rethinking Voxels"
+                        ]
+                    },
+                    {
+                        "title": "LoLip_p",
+                        "names": [
+                            "BVS - Best Vanilla Shader"
+                        ]
+                    },
+                    {
+                        "title": "sixthsurge",
+                        "names": [
+                            "Photon Shaders"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "section": "What comes next?",
+        "disciplines": [
+            {
+                "discipline": "Minecraft Nexuslife",
+                "titles": [
+                    {
+                        "title": "Planned Release",
+                        "names": [
+                            "2027/2028"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

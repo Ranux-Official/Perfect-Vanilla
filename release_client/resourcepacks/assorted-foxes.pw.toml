@@ -1,0 +1,13 @@
+name = "Assorted Foxes"
+filename = "Assorted Foxes - V.2.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DfhyFNiu/versions/kotMMKkX/Assorted%20Foxes%20-%20V.2.0.zip"
+hash-format = "sha512"
+hash = "742d27a25ee1d711b30003b62363fa027412ef6e1c9a147b1a6f0d3e2ce452408b8cded4c7c9073622438466183d3c9f6c283426506d6c9447f7dccd604b27b0"
+
+[update]
+[update.modrinth]
+mod-id = "DfhyFNiu"
+version = "kotMMKkX"

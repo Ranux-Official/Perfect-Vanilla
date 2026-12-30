@@ -1,0 +1,9 @@
+{
+  "mod_enabled": true,
+  "entity_list": [],
+  "server_list": [
+    "hypixel.net",
+    "server_ip_here"
+  ],
+  "server_list_mode": "blacklist"
+}

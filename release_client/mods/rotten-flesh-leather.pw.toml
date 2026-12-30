@@ -1,0 +1,13 @@
+name = "Rotten Flesh Leather"
+filename = "rotten-flesh-leather-v1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/d4FrphnG/versions/1bOTim7C/rotten-flesh-leather-v1.0.1.jar"
+hash-format = "sha512"
+hash = "8012753d67f2e60121b40eb14692d223d14541934817e8a71bd9107c0112ff2df47c8819ad20d6aeabac6d2af79b0e6be577225c6595bc9a6fd0e7edcb2d03fe"
+
+[update]
+[update.modrinth]
+mod-id = "d4FrphnG"
+version = "1bOTim7C"

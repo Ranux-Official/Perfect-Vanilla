@@ -1,0 +1,13 @@
+name = "Breeze Spawn"
+filename = "breezespawn-1.21.1-1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fxCEHNcr/versions/rXd4LkEe/breezespawn-1.21.1-1.5.jar"
+hash-format = "sha512"
+hash = "0de370fa32e71142f57588cbe520eeb827b05891b2e565461faed64cc34589d5b2e3c5a1a8a58a6784ba17dd04a16b7876aad5fcdca4d5c2b2da1dde2f2ce85c"
+
+[update]
+[update.modrinth]
+mod-id = "fxCEHNcr"
+version = "rXd4LkEe"

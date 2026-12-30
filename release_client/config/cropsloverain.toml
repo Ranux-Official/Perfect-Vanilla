@@ -1,0 +1,22 @@
+[general]
+	use_rain_growth_speed = true
+	#The chance describes a 1 out of x chance that a crop will grow extra each tick.
+	rain_growth_speed = 10
+
+[individual]
+	#The chance describes a 1 out of x chance that a crop will grow extra each tick.
+	#Set to 0 to disable speed up for that crop.
+	use_individual_speeds = true
+	bamboo_custom_speed = 8
+	cocoa_custom_speed = 8
+	crops_custom_speed = 16
+	sapling_custom_speed = 8
+	sugar_cane_custom_speed = 12
+	sweet_berry_custom_speed = 6
+	separate_stem_speed = false
+	melon_custom_speed = 12
+	pumpkin_custom_speed = 12
+
+[debug]
+	debug_mode = false
+	halt_regular_growth = false

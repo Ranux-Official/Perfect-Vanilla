@@ -1,0 +1,13 @@
+name = "Fixed Villager Trades"
+filename = "fixed-villager-trades-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/itHGiR2v/versions/9zE8mR5m/fixed-villager-trades-1.2.2.jar"
+hash-format = "sha512"
+hash = "79d8aa8b4eac193acf941a332b63a0bafa2b4c8f0fa99aba11c8fabae1f9650145801f8f39cdb5bc28005fa43e8e31330b76d5a53f5fc37b5ab63c61491115b8"
+
+[update]
+[update.modrinth]
+mod-id = "itHGiR2v"
+version = "9zE8mR5m"

@@ -1,0 +1,13 @@
+name = "Rainbow Enchantment Glint"
+filename = "[1.15+]Rainbow,ALYBH-RE Enchanted Glint.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uyjYjzm8/versions/6GkWN88F/%5B1.15%2B%5DRainbow%2CALYBH-RE%20Enchanted%20Glint.zip"
+hash-format = "sha512"
+hash = "42d9cf37601939764fdee2eb6fac7a6f0f83a0d17ed9015b588aa139a1c07ee3ec1dbf036a3c71d9eea20ed6c7ecbcdd177aaa11048628579507e43a96782e42"
+
+[update]
+[update.modrinth]
+mod-id = "uyjYjzm8"
+version = "6GkWN88F"

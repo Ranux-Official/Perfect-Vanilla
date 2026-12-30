@@ -1,0 +1,5 @@
+#Wed Dec 30 20:53:40 CET 2026
+CHUNK_ANIMATION=0
+FOG=0
+shadowDistance=80.0
+shadowMapResolution=1024

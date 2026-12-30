@@ -1,0 +1,13 @@
+name = "Squid No Glitch"
+filename = "squidnoglitch-mc1.21.1-v21.1.0-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7No3zYTb/versions/TKny1zsH/squidnoglitch-mc1.21.1-v21.1.0-fabric.jar"
+hash-format = "sha512"
+hash = "8c79980e1f677953b42dea0b54a82a75669842cf49c1695e20fc53a7f8b2aff4cb91ead0cb5fe97a50eeceda23ff6f29b2cf2389d0651cdc98ff543bd3de9425"
+
+[update]
+[update.modrinth]
+mod-id = "7No3zYTb"
+version = "TKny1zsH"

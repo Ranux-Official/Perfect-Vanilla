@@ -1,0 +1,83 @@
+# Config of Durability Tooltip (durabilitytooltip).
+# Only used by the game on this computer; servers don't see it.
+# Edit it in game with the Mod configs button in the pause menu, or the Config button in the mod list.
+
+# How the durability in the tooltip looks
+[appearance]
+    # How the durability is written.
+    # Options: numbers, bar, bar_and_numbers, text
+    # Default: numbers
+    style = "numbers"
+
+    # How many characters long the bar is.
+    # Range: 5 to 20
+    # Default: 10
+    barLength = 10
+
+    # Whether the line starts with "Durability:".
+    # Default: true
+    showLabel = true
+
+    # Leaves an empty line between the durability and the rest of the tooltip.
+    # Default: false
+    emptyLine = false
+
+    # With advanced tooltips on (F3 + H), the game adds its own durability line. Turn this on to show the line of this mod there instead.
+    # Default: false
+    replaceAdvancedLine = false
+
+# The colors of the durability in the tooltip
+[colors]
+    # What decides the color of the numbers, bar or text.
+    # Options: by_durability, fixed_color, text_color
+    # Default: by_durability
+    valueColor = "by_durability"
+
+    # The color of the label and the rest of the line.
+    # Format: #RRGGBB
+    # Default: #AAAAAA
+    textColor = "#AAAAAA"
+
+    # The color of the numbers, bar or text.
+    # Format: #RRGGBB
+    # Default: #FFAA00
+    fixedColor = "#FFAA00"
+
+    # The color while an item is in good shape.
+    # Format: #RRGGBB
+    # Default: #55FF55
+    goodColor = "#55FF55"
+
+    # The color while an item is worn.
+    # Format: #RRGGBB
+    # Default: #FFAA00
+    wornColor = "#FFAA00"
+
+    # The color while an item is almost broken.
+    # Format: #RRGGBB
+    # Default: #FF5555
+    almostBrokenColor = "#FF5555"
+
+    # An item with more durability left than this counts as good, one with less as almost broken. The text style uses the same limits.
+    # Format: {min = 1, max = 5}, both between 0 and 100
+    # Default: 10..40
+    wornBetween = { min = 10, max = 40 }
+
+# Which items show their durability
+[items]
+    # Whether to skip all items from mods.
+    # Default: false
+    onlyVanillaItems = false
+
+    # Whether undamaged items show their durability.
+    # Default: true
+    showWhenFull = true
+
+    # Whether broken items show their durability. Only some mods have items that stay when they break.
+    # Default: true
+    showWhenBroken = true
+
+    # Which items show their durability. Takes single items, tags and whole mods.
+    # Entries: ids (minecraft:stone), tags (#c:ores) and mod ids (@create). Start with "!" to refuse these entries instead of allowing them
+    # Default: !, @tconstruct, @supplementaries
+    items = ["!", "@tconstruct", "@supplementaries"]

@@ -1,0 +1,13 @@
+name = "WalksyLib"
+filename = "WalksyLib-2.0.12+1.21-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7P86n6Vg/versions/IrVWBw70/WalksyLib-2.0.12%2B1.21-1.21.1.jar"
+hash-format = "sha512"
+hash = "ad94493d473aa2d94bd56f7da77fc5ef535a43e385d8ca8df6b1e3e9243a2021318fc6f1a81fc30b0daf5d9c7a5b26e1ce07a8d2fe7c1627ee8a48c387cb848e"
+
+[update]
+[update.modrinth]
+mod-id = "7P86n6Vg"
+version = "IrVWBw70"

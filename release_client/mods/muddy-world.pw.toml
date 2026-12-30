@@ -1,0 +1,13 @@
+name = "Muddy World"
+filename = "muddyworld-0.11.1-beta+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B3roGO40/versions/c3PtdBla/muddyworld-0.11.1-beta%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "8b54c114e7212613aafa18e69255910052121977929fdb9e3b7d9d58a7a455fb29d23659c23dc06c0535855a2375c0561d13479c96da1efff5bc259ae2102a10"
+
+[update]
+[update.modrinth]
+mod-id = "B3roGO40"
+version = "c3PtdBla"

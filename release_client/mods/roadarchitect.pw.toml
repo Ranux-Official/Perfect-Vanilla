@@ -1,0 +1,13 @@
+name = "RoadArchitect"
+filename = "roadarchitect-1.6.6-fabric+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dLRvLyY3/versions/SRa3N6UF/roadarchitect-1.6.6-fabric%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "b48dbb012bdc380120075425791d187b5713e3b0e014279136fee50363ce7e8ed083ef490fdec333dc4bbc34734329b45615bad5e2fd94a980fcab7668810c0e"
+
+[update]
+[update.modrinth]
+mod-id = "dLRvLyY3"
+version = "SRa3N6UF"

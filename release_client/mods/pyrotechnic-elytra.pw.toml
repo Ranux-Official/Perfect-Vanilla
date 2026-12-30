@@ -1,0 +1,13 @@
+name = "Pyrotechnic Elytra"
+filename = "pyrotechnic-elytra-fabric-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SomUrE3g/versions/apg8KuCV/pyrotechnic-elytra-fabric-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "6237b7e3a27d0d2a5ecb5ce424141732794983e39de53c02dc3a590acaa38dc5443781f9fd2e601e72a5cf10f84acb86b95217aa1e761d98348e75014fd07151"
+
+[update]
+[update.modrinth]
+mod-id = "SomUrE3g"
+version = "apg8KuCV"

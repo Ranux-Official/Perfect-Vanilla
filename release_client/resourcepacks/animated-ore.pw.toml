@@ -1,0 +1,13 @@
+name = "Animated Ore"
+filename = "Animated-Ore-0.6.11+mc1.20-26.4.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nVJgBqVj/versions/KecKqg2o/Animated-Ore-0.6.11%2Bmc1.20-26.4.zip"
+hash-format = "sha512"
+hash = "d9b007be2368e1384366017a9cc15c20b34dd2168445862c99be843fdf9bccab457f6a8372788a1a72caf2b92faad664ea62eb7633bf2dfb192f2bc0b4206a7f"
+
+[update]
+[update.modrinth]
+mod-id = "nVJgBqVj"
+version = "KecKqg2o"

@@ -1,30 +1,39 @@
-input_base/
-input_release/
-create_pack.sh
+# Local author automation scripts (not published to GitHub)
+/build_common.py
+/build_base.py
+/build_release.py
+/pack_common.sh
+/check_before_upload.py
+
+# Local build inputs and exported releases
+/base_client/build_files/
+/release_client/build_files/
+/release/
 *.mrpack
-*.py
-.DS_Store
-Thumbs.db
 
-
-# Ignored configs (shared)
-**/config/crash_assistant/*
-!**/config/crash_assistant/config.toml
-**/config/iris.properties
-**/config/iris.properties.*
+# Private and machine-specific configuration files
 **/config/sodium-fingerprint.json
 **/config/sodium-fingerprint.json.*
+**/config/iris.properties
+**/config/iris.properties.*
 **/config/NoChatReports/
 **/config/nochatreports*
 **/config/authme.jsonc
 **/config/authme.jsonc.*
 **/config/packed_packs/__version.json
+**/config/crash_assistant/*
+!**/config/crash_assistant/config.toml
 
-# Ignored only in base_client
-base_client/config/DistantHorizons.toml
-base_client/config/DistantHorizons.toml.*
-base_client/config/yosbr/config
-base_client/config/yosbr/config.*
+# Distant Horizons and YOSBR backup files
+**/config/DistantHorizons.toml.*
+**/config/yosbr/config.*
+**/config/yosbr/config/DistantHorizons.toml.*
 
-# Auto-generated shader folders
-**/shaderpacks/*EuphoriaPatches*/
+# Release-only excluded files
+/release_client/shaderpacks/*EuphoriaPatches*
+
+# Python and OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

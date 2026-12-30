@@ -1,0 +1,13 @@
+name = "Better Enchanting Table"
+filename = "Better Enchanting Table v.2.2 (1.21.9 - 1.21.11).zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/d9PIjVLE/versions/qFrGp0l1/Better%20Enchanting%20Table%20v.2.2%20%281.21.9%20-%201.21.11%29.zip"
+hash-format = "sha512"
+hash = "931d4923c463a101a5c95e878bd451f4a7213c37b35de2aeccc3eab6a27f81093c9cd57ad2736bc45b119553fe477b073728d4e8cff3ed7f6552a4b98d5e40ef"
+
+[update]
+[update.modrinth]
+mod-id = "d9PIjVLE"
+version = "qFrGp0l1"

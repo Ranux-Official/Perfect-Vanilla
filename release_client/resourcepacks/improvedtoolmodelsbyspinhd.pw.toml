@@ -1,0 +1,13 @@
+name = "IPTM (Improved Tool Models)"
+filename = "§6Improved Tool Models §8[IPTM 1.21.7].zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bNHIL724/versions/1ZuTNs0g/%C2%A76Improved%20Tool%20Models%20%C2%A78%5BIPTM%201.21.7%5D.zip"
+hash-format = "sha512"
+hash = "b2529ddc43eed6a520d8ba289a0088a005db7c7ef040c674057a1cfdd5377e88c896cce2c6157c2cb2744c2f22b4db05e1efb50d9ca2816517603e2e1bdc84e1"
+
+[update]
+[update.modrinth]
+mod-id = "bNHIL724"
+version = "1ZuTNs0g"

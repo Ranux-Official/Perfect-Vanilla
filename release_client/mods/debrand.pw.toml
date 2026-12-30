@@ -1,0 +1,13 @@
+name = "Debrand"
+filename = "debrand-1.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7275b0eO/versions/9ODLZ99c/debrand-1.1.1.jar"
+hash-format = "sha512"
+hash = "1745c7e3c1f813c25968eee323b6d24b70891e5ca2aecc3f0ad57a845c0197643158d1d5392e660400184b340dcbdd9326b26556f34550343c80e1bb837f74a0"
+
+[update]
+[update.modrinth]
+mod-id = "7275b0eO"
+version = "9ODLZ99c"

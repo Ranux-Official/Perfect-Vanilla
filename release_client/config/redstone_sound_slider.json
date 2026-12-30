@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "sources": {
+    "PISTON": true,
+    "DOORS": false,
+    "COPPER_BULB": true,
+    "MINECART": true,
+    "FENCE_GATES": false,
+    "REDSTONE_TORCH": true,
+    "CRAFTER": true,
+    "BUTTONS": false,
+    "TRIPWIRE_HOOK": false,
+    "PRESSURE_PLATES": true,
+    "DISPENSER": true,
+    "LEVER": false,
+    "TRAPDOORS": false
+  }
+}

@@ -1,0 +1,13 @@
+name = "Splash Changer"
+filename = "SplashChanger-1.1.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YHxZ7hct/versions/XOXMXNPZ/SplashChanger-1.1.0.jar"
+hash-format = "sha512"
+hash = "4e85abc8775c653368838bd34b193e24c68d74d3a06fc2791b537ab7cd42690940d46d5f83fc8bdce3c1f643da31b96dee3533ea452e6edaffc63f33dbdf9359"
+
+[update]
+[update.modrinth]
+mod-id = "YHxZ7hct"
+version = "XOXMXNPZ"

@@ -1,0 +1,13 @@
+name = "Better Spawner Control"
+filename = "betterspawnercontrol-1.21.1-4.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hmAeYRJT/versions/JhtFs2Ik/betterspawnercontrol-1.21.1-4.9.jar"
+hash-format = "sha512"
+hash = "05ec904e6335c6962a96cb4ae3953820897b073e8c8e0dd0fb53dee7d1f62ce23c4e5ac6389ab602681d5796c92589462bf57fc9e99e479a7e83801182bf7fca"
+
+[update]
+[update.modrinth]
+mod-id = "hmAeYRJT"
+version = "JhtFs2Ik"

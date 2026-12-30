@@ -1,0 +1,13 @@
+name = "Golem Spawn Animation"
+filename = "golem-spawn-animation-FABRIC-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1FoZ14MZ/versions/Gw2RKPVK/golem-spawn-animation-FABRIC-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "b3fb5b04d4b1dd27231e0705472c149e0062c7c097251c6139b1ddb3d433f5c7de09530d924cd966cc097ad3a52cf4a916c644eefe61053deb076c6a088cc8dd"
+
+[update]
+[update.modrinth]
+mod-id = "1FoZ14MZ"
+version = "Gw2RKPVK"

@@ -1,0 +1,13 @@
+name = "Bogged Spawn"
+filename = "boggedspawn-1.21.1-1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1TyQZUcH/versions/yb9QeTNh/boggedspawn-1.21.1-1.4.jar"
+hash-format = "sha512"
+hash = "a92fa1adda5de7a342faff5b6813119c8b12fb29129e06698d4d4515d05ef051f7b76026924f48db343edddea2e58a2680fc0b257302dc7044b351e0da0bf3f1"
+
+[update]
+[update.modrinth]
+mod-id = "1TyQZUcH"
+version = "yb9QeTNh"

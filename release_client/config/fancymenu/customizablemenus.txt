@@ -1,0 +1,20 @@
+type = customizablemenus
+
+de.keksuccino.drippyloadingscreen.customization.DrippyOverlayScreen {
+}
+
+net.minecraft.class_442 {
+}
+
+net.minecraft.class_429 {
+}
+
+net.minecraft.class_443 {
+}
+
+io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen {
+}
+
+net.minecraft.class_433 {
+}
+

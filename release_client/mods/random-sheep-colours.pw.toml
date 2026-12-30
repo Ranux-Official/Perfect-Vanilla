@@ -1,0 +1,13 @@
+name = "Random Sheep Colours"
+filename = "randomsheepcolours-1.21.1-3.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SvQDJzPJ/versions/EA3v1F1u/randomsheepcolours-1.21.1-3.7.jar"
+hash-format = "sha512"
+hash = "cdc712bbe708a8fcf02660714c7f9ffdecc8bcdfa34bb3f618370e29f8ab235d37a9e3f8bf567b84e44ab5679dc6768c10dd7bed26932e866ba4831fb48aa45e"
+
+[update]
+[update.modrinth]
+mod-id = "SvQDJzPJ"
+version = "EA3v1F1u"

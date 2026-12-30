@@ -1,0 +1,13 @@
+name = "Fire Rekindled"
+filename = "Fire_Rekindled.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lBQSreft/versions/WkrPuvYe/Fire_Rekindled.zip"
+hash-format = "sha512"
+hash = "038f1b0b106ed9b06a9b026ef4f8e60c4de43b0a56e7074610ca9c320c9983643062465ce2a0188d69e31bc5da50266866ca85f347882aa8297b6d75b323062f"
+
+[update]
+[update.modrinth]
+mod-id = "lBQSreft"
+version = "WkrPuvYe"

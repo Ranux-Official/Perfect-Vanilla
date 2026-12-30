@@ -1,0 +1,38 @@
+{
+  "nova_structures:toxic_lair": {
+    "id": "nova_structures:music.dungeon.toxic_lair",
+    "minDelay": 6000,
+    "maxDelay": 18000,
+    "replaceCurrentMusic": false
+  },
+  "minecraft:trial_chambers": {
+    "id": "structure_music:music.dungeon.trial_chambers",
+    "minDelay": 6000,
+    "maxDelay": 18000,
+    "replaceCurrentMusic": false
+  },
+  "nova_structures:creeping_crypt": {
+    "id": "nova_structures:music.dungeon.crypt",
+    "minDelay": 6000,
+    "maxDelay": 18000,
+    "replaceCurrentMusic": false
+  },
+  "minecraft:stronghold": {
+    "id": "structure_music:music.dungeon.stronghold",
+    "minDelay": 6000,
+    "maxDelay": 18000,
+    "replaceCurrentMusic": false
+  },
+  "nova_structures:lone_citadel": {
+    "id": "nova_structures:music.dungeon.lone_citadel",
+    "minDelay": 6000,
+    "maxDelay": 18000,
+    "replaceCurrentMusic": false
+  },
+  "nova_structures:undead_crypt": {
+    "id": "nova_structures:music.dungeon.crypt",
+    "minDelay": 6000,
+    "maxDelay": 18000,
+    "replaceCurrentMusic": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "splashMode": "RANDOM_SPLASH",
+  "customSplash": "Singular Splash!",
+  "customSplashes": [
+    "%name, that\u0027s you... I think",
+    "Change this in options!",
+    "\u0026cC\u00266o\u0026el\u0026ao\u0026br\u00269e\u00265d\u0026r \u0026a\u0026lSPLASH"
+  ],
+  "color": "YELLOW",
+  "OBFUSCATED": false,
+  "BOLD": false,
+  "STRIKETHROUGH": false,
+  "UNDERLINE": false,
+  "ITALIC": false,
+  "disableButton": false
+}

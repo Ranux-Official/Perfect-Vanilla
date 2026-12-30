@@ -1,0 +1,13 @@
+name = "Mobs On Rails"
+filename = "mobsonrails-1.0.0 fabric-1.20.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SjNPcWNX/versions/6NhYAbrR/mobsonrails-1.0.0%20fabric-1.20.5.jar"
+hash-format = "sha512"
+hash = "dc29d8b2e0f1b90e454e5255bc4a814e842ba53b3fca5b0d66df24c9464dd6828a994120d5466154d697cf4d389cf338651b4f3a2a39babd28d9c23c5a0120fc"
+
+[update]
+[update.modrinth]
+mod-id = "SjNPcWNX"
+version = "6NhYAbrR"

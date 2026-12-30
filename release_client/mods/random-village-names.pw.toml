@@ -1,0 +1,13 @@
+name = "Random Village Names"
+filename = "randomvillagenames-1.21.1-6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/N0ytbukx/versions/k0KLyHA4/randomvillagenames-1.21.1-6.0.jar"
+hash-format = "sha512"
+hash = "cf1c279dfb2ab20801dd2670815bebdc77aa4ed85dd06a9dae37a19c9726adb3dcac28cb6f0c9300bf7bbb4cf878c886fe34d05224b45c692c7acca8d206e24e"
+
+[update]
+[update.modrinth]
+mod-id = "N0ytbukx"
+version = "k0KLyHA4"

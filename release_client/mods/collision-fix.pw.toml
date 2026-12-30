@@ -1,0 +1,13 @@
+name = "Collision Fix"
+filename = "CollisionFix-2.0.1+1.21.1+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/CBtq0jWL/versions/xZGAO2OL/CollisionFix-2.0.1%2B1.21.1%2Bfabric.jar"
+hash-format = "sha512"
+hash = "9c43858666da3b77351625796c0abeb25286cc67b177c6f61e56b369bb2e55d7a833f67a82a99b1e2b572695e30c1311a9cf883a00020181844ee472f1954ed8"
+
+[update]
+[update.modrinth]
+mod-id = "CBtq0jWL"
+version = "xZGAO2OL"

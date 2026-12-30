@@ -1,0 +1,13 @@
+name = "ItemPhysic"
+filename = "ItemPhysic_FABRIC_v1.8.17_mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aT8BzaOj/versions/IZjK6RTK/ItemPhysic_FABRIC_v1.8.17_mc1.21.1.jar"
+hash-format = "sha512"
+hash = "a3f49df979177fb7f1688afe77ce390e82d9a54083ecd09e60f61509d4049582403c2a2bbfaed6af41b0338e83dd2e40e7ed9a5bb25a94b5da65d28d3c2d4ab9"
+
+[update]
+[update.modrinth]
+mod-id = "aT8BzaOj"
+version = "IZjK6RTK"

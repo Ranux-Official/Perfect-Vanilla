@@ -1,0 +1,13 @@
+name = "First-person Model"
+filename = "firstperson-fabric-2.8.0-mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/H5XMjpHi/versions/ccqsqTo1/firstperson-fabric-2.8.0-mc1.21.1.jar"
+hash-format = "sha512"
+hash = "b21056bc671a264ddf4fc4776af9a56c68194ae329194bc13cf7ca6309569258ea0ad7d585436a5dc57d368d5cf68d6b5215f41720271209fde3b8985499dea2"
+
+[update]
+[update.modrinth]
+mod-id = "H5XMjpHi"
+version = "ccqsqTo1"

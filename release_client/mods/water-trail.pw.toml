@@ -1,0 +1,13 @@
+name = "Water Trail"
+filename = "watertrail-1.1-RELEASE.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vk2Hstv7/versions/jmRi3NXK/watertrail-1.1-RELEASE.jar"
+hash-format = "sha512"
+hash = "5afccc58bb3a4e5ac72f048d2d62884a07a217ba5a4248ba5bd4c6c365f64d4bcbd3f5bd150cda3ec57ac37d5d9cf9d584615443d8f8099e03f4601e2f2d051f"
+
+[update]
+[update.modrinth]
+mod-id = "vk2Hstv7"
+version = "jmRi3NXK"

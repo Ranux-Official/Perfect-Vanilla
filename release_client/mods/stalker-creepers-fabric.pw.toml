@@ -1,0 +1,13 @@
+name = "Stalker Creepers [FABRIC]"
+filename = "stalkercreepersfabric-1.19.2+.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y8ciiWUO/versions/638lZKXZ/stalkercreepersfabric-1.19.2%2B.jar"
+hash-format = "sha512"
+hash = "d1a9076a8a0f46d09b588a421081034754814471f260c1d2d11a4150ac46e9bffef10098128744a2f5506f288afc451dba09bd983a858d0bf5ef039c1cc533e3"
+
+[update]
+[update.modrinth]
+mod-id = "y8ciiWUO"
+version = "638lZKXZ"

@@ -1,0 +1,13 @@
+name = "Drippy Loading Screen"
+filename = "drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/v3CYg2V9/versions/IzxVm7Sl/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar"
+hash-format = "sha512"
+hash = "5d2056887b63235ebc5e5f309fb88045f16c48989077f263e9facbae2dac1405c1dccee9b1e91333a8422256854966cb54bcbca62b8e6e935bd44501eb1603c4"
+
+[update]
+[update.modrinth]
+mod-id = "v3CYg2V9"
+version = "IzxVm7Sl"

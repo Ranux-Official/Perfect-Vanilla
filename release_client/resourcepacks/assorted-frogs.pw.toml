@@ -1,0 +1,13 @@
+name = "Assorted Frogs"
+filename = "Assorted Frogs - V.1.0.1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VoxuNFNg/versions/UbAHJhcO/Assorted%20Frogs%20-%20V.1.0.1.zip"
+hash-format = "sha512"
+hash = "36d49121f2c974277c66f28d1bdea848e74b977c8561ebde4693db750f54525f777d9d5edbfdd8110769e115c216ee41fd53690005fb8fc42025330579d2325c"
+
+[update]
+[update.modrinth]
+mod-id = "VoxuNFNg"
+version = "UbAHJhcO"

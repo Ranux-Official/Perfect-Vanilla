@@ -1,0 +1,13 @@
+name = "Structure Dependent Music"
+filename = "structure_music-0.0.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/18mGn49l/versions/cUhcE2uO/structure_music-0.0.7.jar"
+hash-format = "sha512"
+hash = "10d409ccf4d5d07d6390e5ec47ab50a50cc8cdfd1cf8c79221618a0c42c70b153bee92013bea97938d2d55607bb027cc1ac24d67d0ab6a4bdcf817b108205619"
+
+[update]
+[update.modrinth]
+mod-id = "18mGn49l"
+version = "cUhcE2uO"

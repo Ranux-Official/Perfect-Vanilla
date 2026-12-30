@@ -1,0 +1,13 @@
+{
+  "allowMovement": {
+    "xaero.map.gui.GuiMap": true,
+    "net.minecraft.class_433": true,
+    "de.rubixdev.inventorio.client.ui.InventorioScreen": true,
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
+    "main.walksy.lib.core.gui.WalksyLibPanelScreen": true
+  },
+  "hideBackground": {
+    "de.rubixdev.inventorio.client.ui.InventorioScreen": true,
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true
+  }
+}

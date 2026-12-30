@@ -1,0 +1,13 @@
+name = "Redstone Sound Slider"
+filename = "Redstone Sound Slider-1.0.2+mc1.21-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tcswzSAY/versions/dwWMfbQU/Redstone%20Sound%20Slider-1.0.2%2Bmc1.21-fabric.jar"
+hash-format = "sha512"
+hash = "d526b3c1358408ac8d5fe22faabf4d6d645b98c496f1b34250eb3d83396af7f8bdf057ede4e39cf065e8a0f9f59e41567e7c9e941c96b6524719d7a3775bcb39"
+
+[update]
+[update.modrinth]
+mod-id = "tcswzSAY"
+version = "dwWMfbQU"

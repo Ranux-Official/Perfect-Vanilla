@@ -1,0 +1,13 @@
+name = "Assorted Allays (200+ Allays)"
+filename = "Assorted Allays - V.12.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NGFwwrc6/versions/rAw2YYYA/Assorted%20Allays%20-%20V.12.0.zip"
+hash-format = "sha512"
+hash = "8398a705a52aea6c31d5a56b06e40883392076ebc0d21946c061e9eadb77b9bfa2bf704fa7417205bafa3332d687abefb45a6b1d18270ba80eb987958a5d6ab7"
+
+[update]
+[update.modrinth]
+mod-id = "NGFwwrc6"
+version = "rAw2YYYA"

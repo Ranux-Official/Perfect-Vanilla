@@ -1,0 +1,13 @@
+name = "Stray Spawn"
+filename = "strayspawn-1.21.1-4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2lg2mCPe/versions/qMBtP0o5/strayspawn-1.21.1-4.0.jar"
+hash-format = "sha512"
+hash = "1c08d129a038a9d0362d4b7c9abc5f899047d43945a1d7837b7d301762cc0277aa755734024e86a5e24dbf59d9ad12c802149f043d701819346c5ac9b467fd73"
+
+[update]
+[update.modrinth]
+mod-id = "2lg2mCPe"
+version = "qMBtP0o5"

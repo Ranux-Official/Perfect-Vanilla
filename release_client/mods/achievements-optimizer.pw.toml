@@ -1,0 +1,13 @@
+name = "Achievements Optimizer"
+filename = "AchievementOptimizer-fabric-1.21.1-3.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SvXrP8rT/versions/UwxULLom/AchievementOptimizer-fabric-1.21.1-3.0.0.jar"
+hash-format = "sha512"
+hash = "34e1257f20607b19a811f29658a220e396684f856f800083e55cc5010c03d2c1cb8180206c41e012c7dc9a829dc162c7bb88190808af9d19ac53de147a94149d"
+
+[update]
+[update.modrinth]
+mod-id = "SvXrP8rT"
+version = "UwxULLom"

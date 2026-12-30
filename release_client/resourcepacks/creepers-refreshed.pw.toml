@@ -1,0 +1,13 @@
+name = "Creepers Refreshed"
+filename = "creepers-refreshed-v1.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kvnkebyd/versions/W4sPlQUZ/creepers-refreshed-v1.0.zip"
+hash-format = "sha512"
+hash = "038690149e95e5c0f62377cb77219a1bedf9688d41415d64421d9a9284b8ce01e9468a268626e62243a3fae95e765013fc72379f9d3fe989f350a8c08de82d55"
+
+[update]
+[update.modrinth]
+mod-id = "Kvnkebyd"
+version = "W4sPlQUZ"

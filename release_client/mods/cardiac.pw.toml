@@ -1,0 +1,13 @@
+name = "Cardiac"
+filename = "Cardiac-FABRIC-0.5.3.4+1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/C5PewmIj/versions/LJMGid8g/Cardiac-FABRIC-0.5.3.4%2B1.21.jar"
+hash-format = "sha512"
+hash = "70bc91b1f88eee1302f55279aaf9c4d49f03af72c94a40fadc5b10775885bd898c7765b316161d63a2ade3f18752f57fc53c282d424f99a0d46503d46c208697"
+
+[update]
+[update.modrinth]
+mod-id = "C5PewmIj"
+version = "LJMGid8g"

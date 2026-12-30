@@ -1,0 +1,13 @@
+name = "Chat Animation [Smooth Chat]"
+filename = "chatanimation-fabric-1.3.6+mc1.21.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DnNYdJsx/versions/sRAWVgYL/chatanimation-fabric-1.3.6%2Bmc1.21.jar"
+hash-format = "sha512"
+hash = "800c67c38c88b9cbd9507cb1751470308891ac1db714f36be02eb20309344877c387e735681096534d38f34820c41dbd56bcfe9bd2f650801df95a7f9f433f8d"
+
+[update]
+[update.modrinth]
+mod-id = "DnNYdJsx"
+version = "sRAWVgYL"

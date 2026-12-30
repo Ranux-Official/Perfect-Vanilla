@@ -1,0 +1,13 @@
+name = "Medieval Buildings [Nether Edition]"
+filename = "medieval_buildings_nether_edition-1.21.1-1.0.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9zKI9xOD/versions/WXRoCuEb/medieval_buildings_nether_edition-1.21.1-1.0.2-fabric.jar"
+hash-format = "sha512"
+hash = "80fce988160c99050d14733aa09535bd0fb3ba8c95db6c562e1718de918f87e5954d61b2cb1c47dc25d5eb1401e37990221676c4abd4c5159a767dad03fd0a43"
+
+[update]
+[update.modrinth]
+mod-id = "9zKI9xOD"
+version = "WXRoCuEb"

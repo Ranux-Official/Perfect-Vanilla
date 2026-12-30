@@ -1,0 +1,13 @@
+name = "Perfect Vanilla"
+author = "Ranux"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d32bb21f438edf6b75467f35be15c7eef326c5be2d7a365fc6ac4c250351bf23"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"

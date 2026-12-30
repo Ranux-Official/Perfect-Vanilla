@@ -1,0 +1,6 @@
+#Wed Dec 30 20:53:26 CET 2026
+FXAA_EDGE_SENSITIVITY=2
+FXAA_SUBPIXEL=0.75
+MOTION_BLUR=true
+shadowDistance=512.0
+shadowMapResolution=3072

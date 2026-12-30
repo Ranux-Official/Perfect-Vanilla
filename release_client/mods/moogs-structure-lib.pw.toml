@@ -1,0 +1,13 @@
+name = "Moog's Structure Lib (moogs_structures)"
+filename = "MoogsStructureLib-fabric-1.21.1-4.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1oUDhxuy/versions/SL9DmVp9/MoogsStructureLib-fabric-1.21.1-4.1.1.jar"
+hash-format = "sha512"
+hash = "893bb483d3c01331445ed14fcd2df7c4ba725e10c84a8ec139efb8051546e7210b60d94a1f51ae35dbbed3537e6038fa76048c7adb8d8b95a57a319da319f2de"
+
+[update]
+[update.modrinth]
+mod-id = "1oUDhxuy"
+version = "SL9DmVp9"

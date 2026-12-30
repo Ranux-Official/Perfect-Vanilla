@@ -1,0 +1,13 @@
+name = "Passive Shield"
+filename = "passiveshield-1.21.1-4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iQBrasyH/versions/17RGByKP/passiveshield-1.21.1-4.1.jar"
+hash-format = "sha512"
+hash = "86c5c98f1f0f42330eef5f82019adda9f9e5c0123a00c183c2c0f9f04ccd48c9e2f40f6b92df1533101342d688f7bb18a67e1ca757268b8fc41adc9235968fa7"
+
+[update]
+[update.modrinth]
+mod-id = "iQBrasyH"
+version = "17RGByKP"

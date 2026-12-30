@@ -1,0 +1,13 @@
+name = "Hey Wiki"
+filename = "heywiki-fabric-1.7.7+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6DnswkCZ/versions/3YVHln9A/heywiki-fabric-1.7.7%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "fbf50a8df2532222726e8b480020ceda9a90a4b97d4fe04926fdebd0402e28bf3aa16e24867116b9424e146a4b628907c9da30eb19a8beb05b592e5db9baf902"
+
+[update]
+[update.modrinth]
+mod-id = "6DnswkCZ"
+version = "3YVHln9A"

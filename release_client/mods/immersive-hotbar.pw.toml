@@ -1,0 +1,13 @@
+name = "Immersive Hotbar"
+filename = "immersive-hotbar-1.3.0-1.21-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hsPB5xMD/versions/CceGtpUe/immersive-hotbar-1.3.0-1.21-1.21.1.jar"
+hash-format = "sha512"
+hash = "6b6cedea89d26b98f376eca1a95ee2360c3cf073fba4560cb7a2d05cd000de54f14d0fcecf99787687857eb9e707a71522e0963832da231c34100cb704de095c"
+
+[update]
+[update.modrinth]
+mod-id = "hsPB5xMD"
+version = "CceGtpUe"

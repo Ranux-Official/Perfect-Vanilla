@@ -1,0 +1,13 @@
+name = "Snow! Real Magic! ⛄"
+filename = "SnowRealMagic-1.21.1-Fabric-12.2.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iJNje1E8/versions/peTklaC4/SnowRealMagic-1.21.1-Fabric-12.2.11.jar"
+hash-format = "sha512"
+hash = "a28c336434fa88bc697d3aec68d09453047784d95ebf0eff6238c27c63a9ee63411865e60571b78628c6a2c65f3d5471566ec53e7784a809ba13ff787d3f7faa"
+
+[update]
+[update.modrinth]
+mod-id = "iJNje1E8"
+version = "peTklaC4"

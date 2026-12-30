@@ -1,0 +1,13 @@
+name = "Door Knocking"
+filename = "door_knocking-1.0.1+1.21-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MyreyrL3/versions/jzrf0vZq/door_knocking-1.0.1%2B1.21-fabric.jar"
+hash-format = "sha512"
+hash = "61732b3f413d9ddf662b67b58a8a984ffa3f18dc1183ef48f1d93ac8864ce6b7f16e0703a21e626c3c8987797ef16ea2860953f19180023a65feeedeab221fab"
+
+[update]
+[update.modrinth]
+mod-id = "MyreyrL3"
+version = "jzrf0vZq"
